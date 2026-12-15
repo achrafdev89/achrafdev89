@@ -18,6 +18,18 @@ My background in warehouse operations and team leadership brings a collaborative
 
 Explore the applications below through their live demos, source code, and recorded walkthroughs.
 
+### Ash8raf 3D HQ — Interactive 3D workforce dashboard
+
+**Featured project · Virtual headquarters for a creative business**
+
+[<img src="https://raw.githubusercontent.com/achrafdev89/ash8raf-3d-hq/main/screenshots/01-headquarters.png" width="100%" alt="Ash8raf 3D HQ interactive 3D office and workforce dashboard" />](https://achrafdev89.github.io/ash8raf-3d-hq/)
+
+Explore an animated 3D office with customizable virtual employees, interactive workspaces, task assignments, employee conversations, CEO project delegation, and owner review. The public demo uses fictional data and simulated AI responses, so visitors can explore the experience without an API key or access to private business data.
+
+**Stack:** JavaScript · Next.js · React · Three.js · React Three Fiber
+
+[**Live interactive demo**](https://achrafdev89.github.io/ash8raf-3d-hq/) · [Source code & project details](https://github.com/achrafdev89/ash8raf-3d-hq)
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -95,9 +107,9 @@ An independent social networking project with authentication, user profiles, pos
   <img src="https://skillicons.dev/icons?i=js,react,nextjs,tailwind,nodejs,express,mongodb,postgres,html,css,git,github,vercel,netlify&theme=dark" alt="JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, MongoDB, PostgreSQL, HTML, CSS, Git, GitHub, Vercel and Netlify" />
 </div>
 
-- **Frontend:** JavaScript, React, Next.js, HTML, CSS, Tailwind CSS, Framer Motion
+- **Frontend & 3D:** JavaScript, React, Next.js, HTML, CSS, Tailwind CSS, Framer Motion, Three.js, React Three Fiber
 - **Backend & data:** Node.js, Express, REST APIs, MongoDB, PostgreSQL, authentication, real-time communication
-- **Development workflow:** Git, GitHub, responsive design, API integration, debugging, Playwright, Vercel, Netlify, Render
+- **Development workflow:** Git, GitHub, responsive design, API integration, debugging, Playwright, Vercel, Netlify, Render, GitHub Pages
 
 ## Education
 
