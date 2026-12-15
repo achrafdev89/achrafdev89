@@ -18,6 +18,18 @@ My background in warehouse operations and team leadership brings a collaborative
 
 Explore the applications below through their live demos, source code, and recorded walkthroughs.
 
+### HelloFlow — Warehouse Management System (WMS)
+
+**Featured project · Warehouse operations & inventory management**
+
+[<img src="https://raw.githubusercontent.com/achrafdev89/HelloFlow/main/docs/screenshots/stock-overview.png" width="100%" alt="HelloFlow warehouse stock overview and operations dashboard" />](https://achrafdev89.github.io/HelloFlow/)
+
+An independent WMS portfolio project inspired by my hands-on experience in warehouse operations and team leadership. Explore inventory inquiry, inbound receiving, replenishment, directed putaway, RF-style workflows, cycle counting, an interactive warehouse map, and operational dashboards. The live demo uses fictional data; the repository includes a separate REST API and PostgreSQL backend.
+
+**Stack:** JavaScript · React · REST APIs · PostgreSQL · Playwright · GitHub Actions
+
+[**Live interactive demo**](https://achrafdev89.github.io/HelloFlow/) · [Source code & project details](https://github.com/achrafdev89/HelloFlow) · [Demo GIF](https://github.com/achrafdev89/HelloFlow/blob/main/docs/demo.gif) · [Demo video](https://github.com/achrafdev89/HelloFlow/blob/main/docs/demo.mp4)
+
 ### Ash8raf 3D HQ — Interactive 3D workforce dashboard
 
 **Featured project · Virtual headquarters for a creative business**
