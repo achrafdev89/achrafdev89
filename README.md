@@ -10,13 +10,21 @@
 
 ## About me
 
-I'm a full-stack JavaScript developer with a focus on responsive interfaces, thoughtful user experiences, and practical applications. I completed the University of Arizona's 240-hour Full Stack Web Development program and continue building independent projects under the AshDev name.
+I’m a JavaScript developer in Phoenix, Arizona, building responsive web applications with React, Next.js, and Node.js. **I’m looking for a front-end or full-stack development role.**
 
-My background in warehouse operations and team leadership brings a collaborative, detail-oriented approach to software development. I'm seeking my first dedicated front-end or full-stack development role where I can contribute, learn, and grow with a team.
+My projects start with work I know firsthand. As a warehouse lead, I coordinate replenishment and inventory, which inspired HelloFlow. My 3D printing projects led me to build a storefront where customers can preview finishes and estimate print costs.
 
 ## Selected projects
 
-Explore the applications below through their live demos, source code, and recorded walkthroughs.
+### Ash8raf 3D Store — Custom printing storefront
+
+[<img src="https://raw.githubusercontent.com/achrafdev89/ash8raf-3d-store/main/docs/model-viewer.png" width="100%" alt="Nova lamp in the interactive 3D viewer with a rotation slider and finish options" />](https://achrafdev89.github.io/ash8raf-3d-store/)
+
+Rotate a product, change its finish, and try **WELCOME10** in the shopping bag. The public demo simulates orders in the browser. The full-stack app calculates prices on the server, reserves stock in a SQLite transaction, and gives studio staff a dashboard for quotes and orders.
+
+**Stack:** JavaScript · Next.js · React · Three.js · Node.js · SQLite · GitHub Actions
+
+[**Live interactive demo**](https://achrafdev89.github.io/ash8raf-3d-store/) · [Source code](https://github.com/achrafdev89/ash8raf-3d-store) · [28-second walkthrough](https://achrafdev89.github.io/ash8raf-3d-store/demo.mp4)
 
 ### HelloFlow — Warehouse Management System (WMS)
 
@@ -120,8 +128,8 @@ An independent social networking project with authentication, user profiles, pos
 </div>
 
 - **Frontend & 3D:** JavaScript, React, Next.js, HTML, CSS, Tailwind CSS, Framer Motion, Three.js, React Three Fiber
-- **Backend & data:** Node.js, Express, REST APIs, MongoDB, PostgreSQL, authentication, real-time communication
-- **Development workflow:** Git, GitHub, responsive design, API integration, debugging, Playwright, Vercel, Netlify, Render, GitHub Pages
+- **Backend & data:** Node.js, Express, REST APIs, MongoDB, PostgreSQL, SQLite, authentication, real-time communication
+- **Development workflow:** Git, GitHub, responsive design, API integration, debugging, Playwright, GitHub Actions, Vercel, Netlify, Render, GitHub Pages
 
 ## Education
 
