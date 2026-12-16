@@ -1,56 +1,59 @@
+[![Achraf Chibane — Full-stack JavaScript developer in Phoenix, Arizona](https://raw.githubusercontent.com/achrafdev89/achrafdev89/main/assets/achraf-banner.svg)](https://github.com/achrafdev89?tab=repositories)
+
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0:32343B,100:101B2E&text=ACHRAF%20CHIBANE&fontSize=43&fontColor=FFFFFF&fontAlignY=40&desc=Full-Stack%20JavaScript%20Developer%20%7C%20React%20%C2%B7%20Next.js%20%C2%B7%20Node.js&descAlignY=66&descSize=17" alt="Achraf Chibane — Full-Stack JavaScript Developer" />
 
-  **Independent developer · Phoenix, Arizona**
+**Open to front-end and full-stack JavaScript roles**
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/achraf-chibane-674a0a455/)
-  [![Email](https://img.shields.io/badge/Email-Contact-32343B?style=flat-square&logo=gmail&logoColor=white)](mailto:achibane.dev@gmail.com)
-  [![Portfolio](https://img.shields.io/badge/GitHub-Explore%20Projects-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/achrafdev89?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/achraf-chibane-674a0a455/) · [Email](mailto:achibane.dev@gmail.com) · [All repositories](https://github.com/achrafdev89?tab=repositories)
+
 </div>
 
-## About me
+I build web apps with **React, Next.js, and Node.js**. As a warehouse lead, I’ve seen how much time a team can lose tracking down stock. That experience shaped HelloFlow. In my 3D printing studio, a different question led to my latest project. How can a customer preview a custom print and estimate its cost before I start the printer?
 
-I’m a JavaScript developer in Phoenix, Arizona, building responsive web applications with React, Next.js, and Node.js. **I’m looking for a front-end or full-stack development role.**
+## Featured work
 
-My projects start with work I know firsthand. As a warehouse lead, I coordinate replenishment and inventory, which inspired HelloFlow. My 3D printing projects led me to build a storefront where customers can preview finishes and estimate print costs.
+### Ash8raf 3D Store
 
-## Selected projects
+[![Animated walkthrough of the storefront, product viewer, quote calculator and studio dashboard](https://raw.githubusercontent.com/achrafdev89/ash8raf-3d-store/main/docs/demo.gif)](https://achrafdev89.github.io/ash8raf-3d-store/)
 
-### Ash8raf 3D Store — Custom printing storefront
+Rotate a product, switch finishes, or estimate a print from its material, weight, and machine time. The browser demo uses sample orders. The full-stack version calculates prices on the server and reserves inventory in a SQLite transaction.
 
-[<img src="https://raw.githubusercontent.com/achrafdev89/ash8raf-3d-store/main/docs/model-viewer.png" width="100%" alt="Nova lamp in the interactive 3D viewer with a rotation slider and finish options" />](https://achrafdev89.github.io/ash8raf-3d-store/)
+**Next.js · React · Three.js · Node.js · SQLite**
 
-Rotate a product, change its finish, and try **WELCOME10** in the shopping bag. The public demo simulates orders in the browser. The full-stack app calculates prices on the server, reserves stock in a SQLite transaction, and gives studio staff a dashboard for quotes and orders.
+[**Live interactive demo**](https://achrafdev89.github.io/ash8raf-3d-store/) · [Source code](https://github.com/achrafdev89/ash8raf-3d-store) · [28-second walkthrough](https://achrafdev89.github.io/ash8raf-3d-store/demo.mp4) · [Still preview](https://github.com/achrafdev89/ash8raf-3d-store/blob/main/docs/model-viewer.png)
 
-**Stack:** JavaScript · Next.js · React · Three.js · Node.js · SQLite · GitHub Actions
+## More projects
 
-[**Live interactive demo**](https://achrafdev89.github.io/ash8raf-3d-store/) · [Source code](https://github.com/achrafdev89/ash8raf-3d-store) · [28-second walkthrough](https://achrafdev89.github.io/ash8raf-3d-store/demo.mp4)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### HelloFlow — Warehouse Management System (WMS)
-
-**Featured project · Warehouse operations & inventory management**
+### HelloFlow
 
 [<img src="https://raw.githubusercontent.com/achrafdev89/HelloFlow/main/docs/screenshots/stock-overview.png" width="100%" alt="HelloFlow warehouse stock overview and operations dashboard" />](https://achrafdev89.github.io/HelloFlow/)
 
-An independent WMS portfolio project inspired by my hands-on experience in warehouse operations and team leadership. Explore inventory inquiry, inbound receiving, replenishment, directed putaway, RF-style workflows, cycle counting, an interactive warehouse map, and operational dashboards. The live demo uses fictional data; the repository includes a separate REST API and PostgreSQL backend.
+Follow inventory from receiving to putaway, replenish a pick location, or run a cycle count on a simulated RF terminal.
 
-**Stack:** JavaScript · React · REST APIs · PostgreSQL · Playwright · GitHub Actions
+**React · PostgreSQL · Playwright**
 
-[**Live interactive demo**](https://achrafdev89.github.io/HelloFlow/) · [Source code & project details](https://github.com/achrafdev89/HelloFlow) · [Demo GIF](https://github.com/achrafdev89/HelloFlow/blob/main/docs/demo.gif) · [Demo video](https://github.com/achrafdev89/HelloFlow/blob/main/docs/demo.mp4)
+[**Demo**](https://achrafdev89.github.io/HelloFlow/) · [Source](https://github.com/achrafdev89/HelloFlow) · [Demo GIF](https://github.com/achrafdev89/HelloFlow/blob/main/docs/demo.gif) · [Demo video](https://github.com/achrafdev89/HelloFlow/blob/main/docs/demo.mp4)
 
-### Ash8raf 3D HQ — Interactive 3D workforce dashboard
+</td>
+<td width="50%" valign="top">
 
-**Featured project · Virtual headquarters for a creative business**
+### Ash8raf 3D HQ
 
 [<img src="https://raw.githubusercontent.com/achrafdev89/ash8raf-3d-hq/main/screenshots/01-headquarters.png" width="100%" alt="Ash8raf 3D HQ interactive 3D office and workforce dashboard" />](https://achrafdev89.github.io/ash8raf-3d-hq/)
 
-Explore an animated 3D office with customizable virtual employees, interactive workspaces, task assignments, employee conversations, CEO project delegation, and owner review. The public demo uses fictional data and simulated AI responses, so visitors can explore the experience without an API key or access to private business data.
+Explore a virtual office, assign a project to specialists, and review their work. The demo simulates AI responses.
 
-**Stack:** JavaScript · Next.js · React · Three.js · React Three Fiber
+**Next.js · React Three Fiber**
 
-[**Live interactive demo**](https://achrafdev89.github.io/ash8raf-3d-hq/) · [Source code & project details](https://github.com/achrafdev89/ash8raf-3d-hq)
+[**Demo**](https://achrafdev89.github.io/ash8raf-3d-hq/) · [Source](https://github.com/achrafdev89/ash8raf-3d-hq)
 
-<table>
+</td>
+</tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -121,7 +124,7 @@ An independent social networking project with authentication, user profiles, pos
 
 [Live beta](https://ashsocial.onrender.com/) · Source repository is private.
 
-## Technical skills
+## Tools I use
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=js,react,nextjs,tailwind,nodejs,express,mongodb,postgres,html,css,git,github,vercel,netlify&theme=dark" alt="JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, MongoDB, PostgreSQL, HTML, CSS, Git, GitHub, Vercel and Netlify" />
@@ -131,7 +134,7 @@ An independent social networking project with authentication, user profiles, pos
 - **Backend & data:** Node.js, Express, REST APIs, MongoDB, PostgreSQL, SQLite, authentication, real-time communication
 - **Development workflow:** Git, GitHub, responsive design, API integration, debugging, Playwright, GitHub Actions, Vercel, Netlify, Render, GitHub Pages
 
-## Education
+## Education & training
 
 - **University of Arizona — Continuing and Professional Education:** Full Stack Web Development certificate (2023)
 - **Technician Diploma — Computing Operations:** Ghoul Ahcene Vocational Training Center, Algeria (2017)
@@ -142,13 +145,3 @@ An independent social networking project with authentication, user profiles, pos
 <img width="100%" src="https://raw.githubusercontent.com/achrafdev89/achrafdev89/output/assets/contribution-skyline-real.svg" alt="GitHub contribution skyline" />
 
 </details>
-
----
-
-<div align="center">
-
-**Open to front-end and full-stack JavaScript opportunities.**
-
-[Connect on LinkedIn](https://www.linkedin.com/in/achraf-chibane-674a0a455/) · [Email me](mailto:achibane.dev@gmail.com)
-
-</div>
