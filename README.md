@@ -57,60 +57,56 @@ Explore a virtual office, assign a project to specialists, and review their work
 <tr>
 <td width="50%" valign="top">
 
-### ReelNova
-**Cinematic movie and TV discovery**
+### [ReelNova](https://github.com/achrafdev89/reelnova)
 
-[<img src="https://raw.githubusercontent.com/achrafdev89/reelnova/main/docs/screenshots/01-home.png" width="100%" alt="ReelNova home screen" />](https://reelnova-coral.vercel.app)
+[<img src="https://raw.githubusercontent.com/achrafdev89/reelnova/main/docs/screenshots/03-movie-detail.png" width="100%" alt="ReelNova — Title details" />](https://github.com/achrafdev89/reelnova#screenshots)
 
-Explore movies and TV shows through responsive content rails, search, genre filters, detailed pages, and locally saved favorites.
+Search TMDB, explore trailers and cast details, and save favorites locally.
 
-**Stack:** JavaScript · Next.js · React · Tailwind CSS · Framer Motion · TMDB API
+**Next.js · React · Tailwind CSS · Framer Motion · TMDB**
 
-[Live demo](https://reelnova-coral.vercel.app) · [Source code](https://github.com/achrafdev89/reelnova) · [Walkthrough](https://github.com/achrafdev89/reelnova/blob/main/docs/demo.gif)
+[Live app](https://reelnova-coral.vercel.app) · [Walkthrough](https://github.com/achrafdev89/reelnova#demo) · [Gallery](https://github.com/achrafdev89/reelnova#screenshots) · [Code](https://github.com/achrafdev89/reelnova)
 
 </td>
 <td width="50%" valign="top">
 
-### GitHub Developer Finder
-**Developer discovery and analytics**
+### [GitHub Developer Finder](https://github.com/achrafdev89/github-dev-finder)
 
-[<img src="https://raw.githubusercontent.com/achrafdev89/github-dev-finder/main/screenshots/homepage.png" width="100%" alt="GitHub Developer Finder homepage" />](https://github.com/achrafdev89/github-dev-finder)
+[<img src="https://raw.githubusercontent.com/achrafdev89/github-dev-finder/main/screenshots/compare-developers.png" width="100%" alt="GitHub Developer Finder — Compare developers" />](https://github.com/achrafdev89/github-dev-finder#screenshots)
 
-Search developers, explore repositories, compare profiles, visualize language and activity data, and save favorites using GitHub authentication.
+Compare GitHub profiles, inspect repositories, and visualize language usage and contribution activity.
 
-**Stack:** JavaScript · Next.js · React · MongoDB · Auth.js · GitHub APIs · Framer Motion
+**Next.js · React · Auth.js · MongoDB · Recharts**
 
-[Source code](https://github.com/achrafdev89/github-dev-finder) · [Walkthrough](https://github.com/achrafdev89/github-dev-finder/blob/main/assets/appdemo.gif)
+[Walkthrough](https://github.com/achrafdev89/github-dev-finder#demo) · [Gallery](https://github.com/achrafdev89/github-dev-finder#screenshots) · [Code](https://github.com/achrafdev89/github-dev-finder)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### VisionForge
-**AI image generation studio**
+### [VisionForge](https://github.com/achrafdev89/VisionForge)
 
-[<img src="https://raw.githubusercontent.com/achrafdev89/VisionForge/main/screenshots/studio.png" width="100%" alt="VisionForge studio interface" />](https://ai-image-generator.achibane-dev.workers.dev/)
+[<img src="https://raw.githubusercontent.com/achrafdev89/VisionForge/main/screenshots/result.png" width="100%" alt="VisionForge — Generated result" />](https://github.com/achrafdev89/VisionForge#screenshots)
 
-A responsive image-generation interface with prompt tools, visual styles, image previews, downloads, and a gallery. Includes a separate backend API.
+Choose a style and aspect ratio, generate an image from a prompt, and revisit results in a local gallery.
 
-**Stack:** JavaScript · HTML · CSS · Node.js · Express · OpenAI API
+**JavaScript · Canvas · Node.js · Express · OpenAI API**
 
-[Live demo](https://ai-image-generator.achibane-dev.workers.dev/) · [Source code](https://github.com/achrafdev89/VisionForge) · [Walkthrough](https://github.com/achrafdev89/VisionForge/blob/main/screenshots/demo.gif)
+[Live app](https://ai-image-generator.achibane-dev.workers.dev/) · [Walkthrough](https://github.com/achrafdev89/VisionForge#demo) · [Gallery](https://github.com/achrafdev89/VisionForge#screenshots) · [Code](https://github.com/achrafdev89/VisionForge)
 
 </td>
 <td width="50%" valign="top">
 
-### 3D Weather Dashboard
-**Interactive weather and forecasts**
+### [3D Weather Dashboard](https://github.com/achrafdev89/weather-dashboard)
 
-[<img src="https://raw.githubusercontent.com/achrafdev89/weather-dashboard/main/screenshots/home.png" width="100%" alt="3D Weather Dashboard home screen" />](https://3d-weather-dashboard.netlify.app)
+[<img src="https://raw.githubusercontent.com/achrafdev89/weather-dashboard/main/screenshots/forecast.png" width="100%" alt="3D Weather Dashboard — Forecast" />](https://github.com/achrafdev89/weather-dashboard#screenshots)
 
-City search, current conditions, hourly and five-day forecasts, sunrise and sunset information, and animated weather visuals.
+Search for a city, compare hourly and five-day forecasts, and see the sky animate with current conditions.
 
-**Stack:** JavaScript · HTML · CSS · Weather API · Netlify
+**JavaScript · HTML · CSS · Open-Meteo · Netlify**
 
-[Live demo](https://3d-weather-dashboard.netlify.app) · [Source code](https://github.com/achrafdev89/weather-dashboard) · [Walkthrough](https://raw.githubusercontent.com/achrafdev89/weather-dashboard/main/screenshots/demo.gif)
+[Live app](https://3d-weather-dashboard.netlify.app) · [Walkthrough](https://github.com/achrafdev89/weather-dashboard#demo) · [Gallery](https://github.com/achrafdev89/weather-dashboard#screenshots) · [Code](https://github.com/achrafdev89/weather-dashboard)
 
 </td>
 </tr>
