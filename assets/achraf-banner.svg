@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="305" viewBox="0 0 1200 305" role="img" aria-labelledby="title">
+<title id="title">Achraf Chibane — Full-stack JavaScript developer</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#101525"/><stop offset="1" stop-color="#182c42"/></linearGradient>
+<linearGradient id="ink"><stop stop-color="#65e3d3"/><stop offset="1" stop-color="#87a8ff"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.4" fill="#87c9ee" opacity=".23"/></pattern>
+<path id="layer" d="M0 -64 136 0 0 64 -136 0Z"/>
+<style>
+@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes trace{to{stroke-dashoffset:-602}}
+.float{animation:drift 6s ease-in-out infinite}.trace{animation:trace 9s linear infinite}
+@media(prefers-reduced-motion:reduce){.float,.trace{animation:none}}
+</style></defs>
+<rect width="1200" height="305" rx="20" fill="url(#bg)"/>
+<rect x="728" width="450" height="305" fill="url(#dots)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<path d="M57 68h36" stroke="#65e3d3" stroke-width="4"/>
+<text x="108" y="74" fill="#79e6da" font-size="18" letter-spacing="4" font-weight="700">PHOENIX, AZ</text>
+<text x="52" y="162" font-size="79" font-weight="700" letter-spacing="-3" fill="#f5f8ff">Achraf Chibane</text>
+<text x="57" y="222" font-size="31" fill="#c8d9ed">Full-stack JavaScript developer</text>
+</g>
+<g transform="translate(949 157)" stroke="url(#ink)" stroke-width="2.5" stroke-linejoin="round" fill="#152f48" xmlns:xlink="http://www.w3.org/1999/xlink">
+<use xlink:href="#layer" y="51" opacity=".5"/><use xlink:href="#layer" y="26" opacity=".75"/><use xlink:href="#layer"/>
+<g class="float"><use xlink:href="#layer" y="-29" fill="#1b4358"/><use xlink:href="#layer" y="-29" fill="none" stroke="#e1fffa" stroke-width="4" stroke-dasharray="55 547" class="trace"/>
+<path d="M-21 -44 -48 -29 -21 -14 M21 -44 48 -29 21 -14 M10 -53 -10 -5" stroke="#93ffec" stroke-width="6" fill="none"/></g></g></svg>
