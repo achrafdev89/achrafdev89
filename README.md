@@ -14,7 +14,7 @@ I build web apps with **JavaScript, React, Next.js, and Node.js**. My latest pro
 
 ### VisionForge Studio
 
-[![Animated walkthrough of VisionForge Studio’s image editor and gallery](https://raw.githubusercontent.com/achrafdev89/VisionForge-Studio/main/docs/demo.gif)](https://visionforge.chibanea.com/)
+[![Animated walkthrough of VisionForge Studio’s image editor and gallery](https://raw.githubusercontent.com/achrafdev89/VisionForge-Showcase/main/demo.gif)](https://visionforge.chibanea.com/)
 
 Start with a prompt, explore 18 visual styles, and refine a favorite variation. Creators can upscale images up to 4× in the browser and share their work in a community gallery.
 
@@ -22,7 +22,7 @@ I built the credit system to refund failed generations automatically and added d
 
 **JavaScript · Node.js · PostgreSQL · OpenAI API · Stripe (sandbox) · Render**
 
-[**Open VisionForge Studio**](https://visionforge.chibanea.com/) · [Source code](https://github.com/achrafdev89/VisionForge-Studio) · [Watch the demo](https://raw.githubusercontent.com/achrafdev89/VisionForge-Studio/main/docs/demo.gif)
+[**Open VisionForge Studio**](https://visionforge.chibanea.com/) · [Project showcase](https://github.com/achrafdev89/VisionForge-Showcase) · [Watch the demo](https://raw.githubusercontent.com/achrafdev89/VisionForge-Showcase/main/demo.gif)
 
 ### Ash8raf 3D Store
 
