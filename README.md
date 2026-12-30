@@ -8,9 +8,21 @@
 
 </div>
 
-I build web apps with **React, Next.js, and Node.js**. As a warehouse lead, I’ve seen how much time a team can lose tracking down stock. That experience shaped HelloFlow. In my 3D printing studio, a different question led to my latest project. How can a customer preview a custom print and estimate its cost before I start the printer?
+I build web apps with **JavaScript, React, Next.js, and Node.js**. My latest project, **VisionForge Studio**, brings image generation, editing, and sharing into one workspace. My other projects grew out of challenges I know firsthand, from tracking stock as a warehouse lead to quoting custom prints in my 3D printing studio.
 
 ## Featured work
+
+### VisionForge Studio
+
+[![Animated walkthrough of VisionForge Studio’s image editor and gallery](https://raw.githubusercontent.com/achrafdev89/VisionForge-Studio/main/docs/demo.gif)](https://visionforge.chibanea.com/)
+
+Start with a prompt, explore 18 visual styles, and refine a favorite variation. Creators can upscale images up to 4× in the browser and share their work in a community gallery.
+
+I built the credit system to refund failed generations automatically and added daily and monthly spending limits. GitHub Actions tests the backend against both SQLite and PostgreSQL.
+
+**JavaScript · Node.js · PostgreSQL · OpenAI API · Stripe (sandbox) · Render**
+
+[**Open VisionForge Studio**](https://visionforge.chibanea.com/) · [Source code](https://github.com/achrafdev89/VisionForge-Studio) · [Watch the demo](https://raw.githubusercontent.com/achrafdev89/VisionForge-Studio/main/docs/demo.gif)
 
 ### Ash8raf 3D Store
 
@@ -85,15 +97,13 @@ Compare GitHub profiles, inspect repositories, and visualize language usage and 
 <tr>
 <td width="50%" valign="top">
 
-### [VisionForge](https://github.com/achrafdev89/VisionForge)
+### AshSocial — Full-stack social platform
 
-[<img src="https://raw.githubusercontent.com/achrafdev89/VisionForge/main/screenshots/result.png" width="100%" alt="VisionForge — Generated result" />](https://github.com/achrafdev89/VisionForge#screenshots)
+An independent social networking project with authentication, user profiles, posts, stories, reactions, real-time messaging, notifications, and media sharing.
 
-Choose a style and aspect ratio, generate an image from a prompt, and revisit results in a local gallery.
+**Stack:** Next.js · React · MongoDB · Auth.js · Socket.IO · Cloudinary · Tailwind CSS
 
-**JavaScript · Canvas · Node.js · Express · OpenAI API**
-
-[Live app](https://ai-image-generator.achibane-dev.workers.dev/) · [Walkthrough](https://github.com/achrafdev89/VisionForge#demo) · [Gallery](https://github.com/achrafdev89/VisionForge#screenshots) · [Code](https://github.com/achrafdev89/VisionForge)
+[Live beta](https://ashsocial.onrender.com/) · Source repository is private.
 
 </td>
 <td width="50%" valign="top">
@@ -111,14 +121,6 @@ Search for a city, compare hourly and five-day forecasts, and see the sky animat
 </td>
 </tr>
 </table>
-
-### AshSocial — Full-stack social platform
-
-An independent social networking project with authentication, user profiles, posts, stories, reactions, real-time messaging, notifications, and media sharing.
-
-**Stack:** Next.js · React · MongoDB · Auth.js · Socket.IO · Cloudinary · Tailwind CSS
-
-[Live beta](https://ashsocial.onrender.com/) · Source repository is private.
 
 ## Tools I use
 
